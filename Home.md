@@ -29,6 +29,6 @@ sure
 ## Questions 🌐
 If you have any additional questions, do not hesitate to reach out by clicking on either link:
 
-<a href='https://github.com/yangcs907' target='_blank'>Github</a>
+**[GitHub](https://github.com/yangcs907)**
 
-<a href='mailto:yangcs907@gmail.com'>Email</a>
+**[Email](mailto:yangcs907@gmail.com)**
