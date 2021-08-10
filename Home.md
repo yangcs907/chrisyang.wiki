@@ -1,9 +1,9 @@
 # Chris Yang
   [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 ## Description 📝
-Christopher
+Chris is cool
 
-## Table of Contents 📄	
+## Table of Contents 📄
 * [Installation](#Installation)
 * [Usage](#Usage)
 * [Contributing](#Contributing)
@@ -15,8 +15,8 @@ Christopher
 npm i
 ```
 
-## Usage 
-To be cool
+## Usage
+To be awesome
 
 ## Contributing
 ```
@@ -24,11 +24,11 @@ Myself
 ```
 
 ## Tests
-huh
+sure
 
-## Questions 🌐	
+## Questions 🌐
 If you have any additional questions, do not hesitate to reach out by clicking on either link:
 
-[GitHub](wwww.https://github.com/yangcs907)
+**[GitHub](https://github.com/yangcs907)**
 
 **[Email](yangcs907@gmail.com)**
